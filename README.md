@@ -6,9 +6,9 @@ The color palette is built around the signature CachyOS teal accents, blending a
 
 ## 🌟 Previews
 
-| Hyprland Edition | Niri Edition |
-| --- | --- |
-| <img src="CachyOS-Hyprland.png" width="400"> | <img src="CachyOS-Niri.png" width="400"> |
+| Hyprland Edition | Hyprland Edition ver. 2 | Niri Edition |
+| --- | --- | --- |
+| <img src="CachyOS-Hyprland.png" width="300"> | <img src="CachyOS-Hyprland-v2.png" width="300"> | <img src="CachyOS-Niri.png" width="300"> |
 
 ## 📁 Available Editions
 
